@@ -4,6 +4,12 @@ Append-only. Newest entries at top. Every strategic decision made during a Claud
 
 ---
 
+## 2026-12-07
+
+- **"Just a couple of girl dads" added to site copy** (Benita's suggestion). Homepage hero line, Jason and Andy section, /learn intro line, and meta/link-preview descriptions. "Two dads, one toolbox" kept elsewhere so it doesn't repeat.
+
+---
+
 ## 2026-11-28
 
 - **Added /text short link** (thedadsquad.la/text) for Instagram bio, story link stickers, Facebook and print. Opens Messages with "Hey Dad, I need help!" prefilled on phones, button fallback, fires Meta Pixel Contact event. Number never shown as text.
