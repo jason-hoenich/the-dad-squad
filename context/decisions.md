@@ -4,6 +4,12 @@ Append-only. Newest entries at top. Every strategic decision made during a Claud
 
 ---
 
+## 2026-12-11
+
+- **New /agents page: First 30 Days Home package, sold through real estate agents** as a closing gift. Two dads, one visit for the move-in punch list (curtains, TV mounting on studs, furniture assembly, hanging, small fixes) plus a "know your house" walkthrough (shutoffs, breaker panel, studs and anchors, filters). Agent texts at closing, gets a gift card with their name on it to hand over. Pricing by text with a set agent price per package. Page prints as a one-sheet. Linked as "For Agents" in the desktop nav on /, /learn and /agents, and in the footer on / and /learn; /realtors also resolves.
+
+---
+
 ## 2026-12-07
 
 - **"Just a couple of girl dads" added to site copy** (Benita's suggestion). Homepage hero line, Jason and Andy section, /learn intro line, and meta/link-preview descriptions. "Two dads, one toolbox" kept elsewhere so it doesn't repeat.

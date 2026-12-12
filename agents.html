@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2A1D14">
+<title>First 30 Days Home, for Real Estate Agents | The Dad Squad, Eastside LA</title>
+<meta name="description" content="A closing gift your buyers will use. The Dad Squad's First 30 Days Home package: two dads, one visit, the new-house punch list done, plus a walkthrough of how the house works.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.thedadsquad.la/agents">
+<meta property="og:site_name" content="The Dad Squad">
+<meta property="og:title" content="First 30 Days Home | The Dad Squad for Agents">
+<meta property="og:description" content="A closing gift that gets used. Two dads knock out the new-house punch list and show your buyers how their house works.">
+<meta property="og:image" content="https://www.thedadsquad.la/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="First 30 Days Home | The Dad Squad for Agents">
+<meta name="twitter:description" content="A closing gift that gets used. Two dads knock out the new-house punch list and show your buyers how their house works.">
+<meta name="twitter:image" content="https://www.thedadsquad.la/og-image-v4.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://www.thedadsquad.la/agents">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ground: #2A1D14;
+    --surface: #3D2B1F;
+    --line: #4E3828;
+    --line2: #6B4226;
+    --ink: #FAF3E8;
+    --muted: #DCCAB4;
+    --faint: #B8A089;
+    --g1: #F4A261;
+    --g2: #F2D06B;
+    --grad: linear-gradient(100deg, #E8722A 0%, #F2D06B 100%);
+    --on-grad: #2A1D14;
+    --sans: 'Inter Tight', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); background: var(--ground); color: var(--ink); font-size: 17px; line-height: 1.55; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 32px; }
+  section { scroll-margin-top: 80px; }
+  .grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .eyebrow { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: 0.18em; color: var(--g1); text-transform: uppercase; }
+  .eyebrow::before { content: "\25C6  "; }
+  h2.title { font-weight: 800; font-size: clamp(34px, 4.6vw, 52px); line-height: 1; letter-spacing: -0.045em; margin-top: 16px; }
+  .sub { color: var(--muted); margin-top: 18px; max-width: 680px; }
+  .pad { padding: 88px 0; }
+  .band { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .rule { border-top: 1px solid var(--line); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 30px; }
+  .band .card { background: var(--ground); }
+  .card h3 { font-weight: 800; font-size: 22px; letter-spacing: -0.03em; }
+  .card p { color: var(--muted); font-size: 16px; margin-top: 10px; }
+  .grid { display: grid; gap: 16px; margin-top: 48px; }
+  .g3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .step-n { font-family: var(--mono); font-size: 14px; font-weight: 600; color: var(--g1); }
+  .step h3 { margin: 18px 0 8px; font-size: 24px; }
+
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 18px 32px; border-radius: 999px; font-weight: 600; font-size: 18px; text-decoration: none; transition: transform .15s, box-shadow .2s, border-color .2s; }
+  .btn-grad { background: var(--grad); color: var(--on-grad); }
+  .btn-grad:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(232,114,42,0.3); }
+  .btn-ghost { border: 1px solid var(--line2); color: var(--ink); background: none; font-family: inherit; cursor: pointer; }
+  .btn-ghost:hover { border-color: var(--g1); }
+  .btn-sm { padding: 12px 22px; font-size: 15px; }
+
+  /* nav */
+  .nav { position: sticky; top: 0; z-index: 50; background: rgba(42,29,20,0.9); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
+  .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .logo-mark { width: 40px; height: 40px; border-radius: 11px; background: var(--grad); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+  .logo-text b { font-weight: 800; font-size: 19px; letter-spacing: 0.02em; }
+  .logo-text small { font-family: var(--mono); font-size: 11px; letter-spacing: 0.32em; color: var(--g1); }
+  .nav-links { display: flex; align-items: center; gap: 30px; font-size: 16px; }
+  .nav-links a:not(.btn) { color: var(--muted); text-decoration: none; }
+  .nav-links a:not(.btn):hover { color: var(--ink); }
+
+  /* hero */
+  .hero { position: relative; overflow: hidden; background: radial-gradient(ellipse 60% 70% at 85% 0%, rgba(232,114,42,0.18), transparent 70%); }
+  .hero-watermark { position: absolute; left: 0; right: 0; top: -10px; text-align: center; font-weight: 900; font-size: clamp(110px, 17vw, 240px); line-height: 1; letter-spacing: -0.04em; color: transparent; -webkit-text-stroke: 2px var(--line); white-space: nowrap; pointer-events: none; user-select: none; }
+  .hero-inner { position: relative; max-width: 960px; margin: 0 auto; padding: 140px 32px 100px; text-align: center; }
+  .pill { display: inline-flex; gap: 12px; align-items: center; border: 1px solid var(--line2); background: var(--surface); color: var(--muted); font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: 0.18em; padding: 10px 20px; border-radius: 999px; }
+  .pill span { color: var(--g1); }
+  .hero h1 { font-weight: 900; font-size: clamp(50px, 8.5vw, 100px); line-height: 0.95; letter-spacing: -0.055em; margin-top: 36px; }
+  .hero p.lead { font-size: clamp(18px, 2vw, 22px); color: var(--muted); max-width: 700px; margin: 32px auto 0; }
+  .hero .ctas { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 40px; }
+  .hero .fine { font-size: 15px; color: var(--faint); margin-top: 26px; }
+  .nowrap { white-space: nowrap; }
+
+  /* package */
+  .pkg-frame { background: var(--grad); border-radius: 28px; padding: 2px; margin-top: 48px; }
+  .pkg { background: var(--ground); border-radius: 26px; padding: clamp(28px, 5vw, 56px); display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+  .pkg-tag { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--g1); }
+  .pkg h3 { font-weight: 900; font-size: clamp(30px, 3.6vw, 40px); line-height: 1; letter-spacing: -0.045em; margin-top: 14px; }
+  .pkg .pitch { color: var(--muted); margin-top: 16px; }
+  .list { list-style: none; margin-top: 8px; }
+  .list li { position: relative; padding: 9px 0 9px 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: 16px; }
+  .list li:first-child { border-top: none; }
+  .list li::before { content: "\2713"; position: absolute; left: 0; top: 9px; color: var(--g1); font-weight: 700; }
+  .list .group { font-family: var(--mono); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--faint); padding: 18px 0 6px; border-top: none; }
+  .list .group::before { content: none; }
+  .list li.plus::before { content: "+"; color: var(--g2); font-size: 18px; top: 6px; }
+  .list li.plus { color: var(--ink); }
+  .note { margin-top: 24px; color: var(--faint); font-size: 15px; max-width: 780px; }
+  .note strong { color: var(--ink); }
+
+  /* final */
+  .final { background: radial-gradient(ellipse 60% 70% at 85% 0%, rgba(232,114,42,0.18), transparent 70%); text-align: center; }
+  .final h2 { font-weight: 900; font-size: clamp(44px, 7vw, 84px); line-height: 0.95; letter-spacing: -0.055em; }
+  .final .sub { margin: 24px auto 0; }
+  .hoods { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 32px; }
+  .hoods span { border: 1px solid var(--line2); color: var(--muted); font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; padding: 8px 16px; border-radius: 999px; text-transform: uppercase; }
+  .final .ctas { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 40px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 14px; color: var(--faint); padding-top: 28px; padding-bottom: 28px; }
+  footer a { text-decoration: none; }
+  .print-only { display: none; }
+
+  /* mobile */
+  .sticky-cta { display: none; }
+  @media (max-width: 860px) {
+    .nav-links a:not(.btn) { display: none; }
+    .nav-links a.keep:not(.btn) { display: inline; font-size: 15px; }
+    .nav-links .btn { display: none; }
+    .nav-links a, .logo-text b, .logo-text small { white-space: nowrap; }
+    .hero-inner { padding: 100px 24px 80px; }
+    .wrap { padding: 0 24px; }
+    .pad { padding: 72px 0; }
+    body { padding-bottom: 84px; }
+    .sticky-cta { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; padding: 12px 16px; background: rgba(42,29,20,0.96); border-top: 1px solid var(--line); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    .sticky-cta a { flex: 1; text-align: center; padding: 15px; border-radius: 999px; font-weight: 600; text-decoration: none; }
+    .sticky-cta .t { background: var(--grad); color: var(--on-grad); }
+    .sticky-cta .c { border: 1px solid var(--line2); color: var(--ink); }
+  }
+
+  /* print: one sheet an agent can hand over or attach */
+  @media print {
+    @page { size: letter; margin: 0.45in; }
+    :root { --ground: #fff; --surface: #fff; --line: #ddd; --line2: #ccc; --ink: #2A1D14; --muted: #4a3a2e; --faint: #7a6656; --g1: #C85A16; }
+    body { font-size: 11pt; line-height: 1.4; padding: 0; background: #fff; }
+    .nav, .sticky-cta, .hero-watermark, .no-print, .hero .ctas, .final .ctas, footer { display: none !important; }
+    .print-only { display: block; }
+    .grad-text { background: none; color: #C85A16; -webkit-text-fill-color: #C85A16; }
+    .hero, .final, .band { background: none !important; border: none; }
+    .hero-inner { padding: 0 0 10pt; text-align: left; max-width: none; }
+    .pill { display: none; }
+    .hero h1 { font-size: 30pt; margin-top: 6pt; }
+    .hero p.lead { font-size: 11.5pt; margin: 8pt 0 0; max-width: none; }
+    .hero .fine { margin-top: 6pt; font-size: 10pt; }
+    .wrap { padding: 0; max-width: none; }
+    .pad { padding: 8pt 0; }
+    .rule { border-top: 1px solid #ddd; }
+    h2.title { font-size: 16pt; margin-top: 4pt; }
+    .eyebrow { font-size: 8pt; }
+    .sub { margin-top: 4pt; max-width: none; }
+    .pkg-frame { background: none; border: 1.5px solid #E8722A; border-radius: 12pt; padding: 0; margin-top: 8pt; }
+    .pkg { padding: 12pt 14pt; gap: 16pt; grid-template-columns: 1fr 1fr; border-radius: 12pt; }
+    .pkg h3 { font-size: 18pt; margin-top: 4pt; }
+    .pkg .pitch { margin-top: 6pt; }
+    .list li { padding: 2pt 0 2pt 16pt; font-size: 10pt; }
+    .list li::before { top: 2pt; }
+    .list li.plus::before { top: 0; }
+    .list .group { padding: 6pt 0 2pt; font-size: 8pt; }
+    .grid { margin-top: 8pt; gap: 8pt; }
+    .g3 { grid-template-columns: repeat(3, 1fr); }
+    .card { padding: 9pt 10pt; border-radius: 10pt; border: 1px solid #ddd; }
+    .card h3, .step h3 { font-size: 11.5pt; margin: 3pt 0 2pt; }
+    .card p { font-size: 9.5pt; margin-top: 2pt; }
+    .note { margin-top: 6pt; font-size: 9pt; }
+    .why { display: none; }
+    .final { text-align: left; }
+    .final h2 { font-size: 18pt; }
+    .final .sub { margin: 4pt 0 0; }
+    .hoods { justify-content: flex-start; margin-top: 6pt; gap: 4pt; }
+    .hoods span { font-size: 7pt; padding: 2pt 7pt; }
+    .print-brand { font-family: var(--mono); font-size: 9pt; letter-spacing: 0.2em; color: #C85A16; font-weight: 600; }
+    .print-contact { margin-top: 8pt; font-weight: 700; font-size: 12pt; }
+  }
+</style>
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1242045007723965');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1242045007723965&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap nav-inner">
+    <a href="/" class="logo" aria-label="The Dad Squad home">
+      <span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2A1D14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+      <span class="logo-text"><b>THE DAD SQUAD</b><small>EASTSIDE LA</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="/#services">Services</a>
+      <a href="/#retainer">Retainer</a>
+      <a href="/learn">Learn &amp; Gifts</a>
+      <a href="/agents" class="keep" aria-current="page" style="color:var(--ink)">For Agents</a>
+      <a href="sms:+13234408809?&amp;body=Hey%20Dad%2C%20I%27m%20an%20agent%20and%20want%20to%20gift%20First%2030%20Days%20Home!" class="btn btn-grad btn-sm js-contact">Text a Dad</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-watermark" aria-hidden="true">NEW KEYS</div>
+  <div class="hero-inner">
+    <p class="print-only print-brand">THE DAD SQUAD &middot; EASTSIDE LA &middot; FOR REAL ESTATE AGENTS</p>
+    <div class="pill"><span>&#9670;</span> FOR REAL ESTATE AGENTS</div>
+    <h1>First 30 Days <span class="grad-text nowrap">Home.</span></h1>
+    <p class="lead">The closing gift your buyers will actually use. Two dads show up, knock out the new-house punch list, and show your clients how their house works before they need to know.</p>
+    <div class="ctas">
+      <a href="sms:+13234408809?&amp;body=Hey%20Dad%2C%20I%27m%20an%20agent%20and%20want%20to%20gift%20First%2030%20Days%20Home!" class="btn btn-grad js-contact">Gift it to a buyer &rarr;</a>
+      <button type="button" class="btn btn-ghost" onclick="window.print()">Print the one-sheet</button>
+    </div>
+    <p class="fine">Just a couple of girl dads from the eastside, doing the stuff nobody puts in the inspection report.</p>
+  </div>
+</header>
+
+<section id="package" class="rule pad">
+  <div class="wrap">
+    <div class="eyebrow">The package</div>
+    <h2 class="title">Every place has <span class="grad-text">a list.</span></h2>
+    <p class="sub">New owners move in to boxes, bare windows and a TV leaning on the wall. We take the list off their plate in one visit.</p>
+
+    <div class="pkg-frame"><div class="pkg">
+      <div>
+        <div class="pkg-tag">Two dads, one visit</div>
+        <h3>The move-in punch list</h3>
+        <p class="pitch">If it's broken, wobbly or half-finished, we're on it.</p>
+        <ul class="list">
+          <li class="group">We handle</li>
+          <li>Curtain rods and blinds</li>
+          <li>TV mounting on studs, cords tidied</li>
+          <li>Furniture assembly</li>
+          <li>Art, mirrors and shelves, hung level</li>
+          <li>Sticky doors, loose hinges, wobbly cabinet pulls</li>
+          <li>Patching the holes the last owners left</li>
+          <li>The little stuff the previous owners left behind</li>
+        </ul>
+      </div>
+      <div>
+        <div class="pkg-tag">Plus the part they keep</div>
+        <h3>Know your house</h3>
+        <p class="pitch">Before we leave, a Dad walks your buyers through the basics. Nobody's born knowing where the stud is.</p>
+        <ul class="list">
+          <li class="group">We show them</li>
+          <li class="plus">Where the water shutoffs are</li>
+          <li class="plus">How the breaker panel is laid out</li>
+          <li class="plus">How to find a stud and pick an anchor</li>
+          <li class="plus">Which filters, batteries and bulbs need changing</li>
+          <li class="plus">What's worth calling a pro for</li>
+        </ul>
+      </div>
+    </div></div>
+    <p class="note"><strong>Not licensed contractors.</strong> New wiring, plumbing and anything that needs a permit gets referred out to a licensed pro. Pricing by text, with a set agent price per package.</p>
+  </div>
+</section>
+
+<section class="band pad">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2 class="title">One text from you. <span class="grad-text">We take it from there.</span></h2>
+    <div class="grid g3">
+      <div class="card step"><div class="step-n">01</div><h3>You text us at closing</h3><p>Your client's name and neighborhood. We send a gift card with your name on it to hand over with the keys.</p></div>
+      <div class="card step"><div class="step-n">02</div><h3>Your buyer texts a Dad</h3><p>&ldquo;Hey Dad, I need help!&rdquo; plus their list and a few photos. We book the visit around their move.</p></div>
+      <div class="card step"><div class="step-n">03</div><h3>Same two dads show up</h3><p>List done, house explained. We let them know who sent us.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad why">
+  <div class="wrap">
+    <div class="eyebrow">Why agents send us</div>
+    <h2 class="title">Better than a wine basket.</h2>
+    <div class="grid g3">
+      <div class="card"><h3>It gets used</h3><p>Every new owner has the same pile of first-week jobs. This gift clears it.</p></div>
+      <div class="card"><h3>Your name stays in the house</h3><p>The TV on the wall and the curtains that finally went up came from you.</p></div>
+      <div class="card"><h3>Same two dads every visit</h3><p>No marketplace roulette. Your clients meet Jason and Andy, and they get the same two back next time.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final pad rule">
+  <div class="wrap">
+    <h2>Got a closing <span class="grad-text">coming up?</span></h2>
+    <p class="sub">Text us the client's neighborhood and closing date and we'll set it up.</p>
+    <div class="hoods"><span>Silver Lake</span><span>Echo Park</span><span>Atwater Village</span><span>Los Feliz</span><span>Eagle Rock</span><span>Highland Park</span><span>Glendale</span></div>
+    <div class="ctas">
+      <a href="sms:+13234408809?&amp;body=Hey%20Dad%2C%20I%27m%20an%20agent%20and%20want%20to%20gift%20First%2030%20Days%20Home!" class="btn btn-grad js-contact">Text a Dad &rarr;</a>
+      <a href="mailto:heyDad@thedadsquad.la?subject=First%2030%20Days%20Home%20for%20my%20buyers" class="btn btn-ghost">Email a Dad &rarr;</a>
+    </div>
+    <p class="print-only print-contact">Text a Dad: thedadsquad.la/text &nbsp;&middot;&nbsp; heyDad@thedadsquad.la &nbsp;&middot;&nbsp; thedadsquad.la/agents</p>
+  </div>
+</section>
+
+<footer class="rule">
+  <div class="wrap">
+    <span>&copy; 2026 The Dad Squad. Two dads, one toolbox.</span>
+    <span><a href="/">Back to the main site &rarr;</a></span>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a href="sms:+13234408809?&amp;body=Hey%20Dad%2C%20I%27m%20an%20agent%20and%20want%20to%20gift%20First%2030%20Days%20Home!" class="t js-contact">Text a Dad</a>
+  <a href="#package" class="c">The package</a>
+</div>
+
+<script>
+  document.querySelectorAll('.js-contact').forEach(function (a) {
+    a.addEventListener('click', function () { if (window.fbq) fbq('track', 'Contact'); });
+  });
+</script>
+</body>
+</html>

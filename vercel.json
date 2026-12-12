@@ -15,6 +15,14 @@
     {
       "source": "/text",
       "destination": "/text.html"
+    },
+    {
+      "source": "/agents",
+      "destination": "/agents.html"
+    },
+    {
+      "source": "/realtors",
+      "destination": "/agents.html"
     }
   ]
 }
