@@ -23,6 +23,29 @@
     {
       "source": "/realtors",
       "destination": "/agents.html"
+    },
+    {
+      "source": "/vault",
+      "destination": "/vault.html"
+    },
+    {
+      "source": "/digital-vault",
+      "destination": "/vault.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/vault.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
     }
   ]
 }

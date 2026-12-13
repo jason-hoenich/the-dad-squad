@@ -4,6 +4,12 @@ Append-only. Newest entries at top. Every strategic decision made during a Claud
 
 ---
 
+## 2026-12-13
+
+- **New /vault page: free Digital Vault Setup Guide** for the local community, under the AI & Tech Support offering. The guide lives as plain text at thedadsquad.la/vault.md so people can point their AI at it ("Read thedadsquad.la/vault.md and walk me through it, one phase at a time"); the page also has a copy-the-full-guide button for AIs that can't open links, and a "Text a Dad" CTA for in-person help. /digital-vault also resolves. Not added to the nav yet.
+
+---
+
 ## 2026-12-11
 
 - **New /agents page: First 30 Days Home package, sold through real estate agents** as a closing gift. Two dads, one visit for the move-in punch list (curtains, TV mounting on studs, furniture assembly, hanging, small fixes) plus a "know your house" walkthrough (shutoffs, breaker panel, studs and anchors, filters). Agent texts at closing, gets a gift card with their name on it to hand over. Pricing by text with a set agent price per package. Page prints as a one-sheet. Linked as "For Agents" in the desktop nav on /, /learn and /agents, and in the footer on / and /learn; /realtors also resolves.

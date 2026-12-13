@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2A1D14">
+<title>Digital Vault Setup Guide | The Dad Squad, Eastside LA</title>
+<meta name="description" content="A free guide for setting up a household digital vault, built to hand to your AI assistant so it can walk you through it one phase at a time.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.thedadsquad.la/vault">
+<meta property="og:site_name" content="The Dad Squad">
+<meta property="og:title" content="Digital Vault Setup Guide | The Dad Squad">
+<meta property="og:description" content="Lock the hub account, set up emergency access for your person, and map where everything lives. Built to hand to your AI assistant.">
+<meta property="og:image" content="https://www.thedadsquad.la/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Digital Vault Setup Guide | The Dad Squad">
+<meta name="twitter:description" content="Lock the hub account, set up emergency access for your person, and map where everything lives. Built to hand to your AI assistant.">
+<meta name="twitter:image" content="https://www.thedadsquad.la/og-image-v4.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://www.thedadsquad.la/vault">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+
+  :root {
+    --ground: #2A1D14;
+    --surface: #3D2B1F;
+    --line: #4E3828;
+    --line2: #6B4226;
+    --ink: #FAF3E8;
+    --muted: #DCCAB4;
+    --faint: #B8A089;
+    --g1: #F4A261;
+    --g2: #F2D06B;
+    --grad: linear-gradient(100deg, #E8722A 0%, #F2D06B 100%);
+    --on-grad: #2A1D14;
+    --sans: 'Inter Tight', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); background: var(--ground); color: var(--ink); font-size: 17px; line-height: 1.55; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 32px; }
+  section { scroll-margin-top: 80px; }
+  .grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .eyebrow { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: 0.18em; color: var(--g1); text-transform: uppercase; }
+  .eyebrow::before { content: "\25C6  "; }
+  h2.title { font-weight: 800; font-size: clamp(34px, 4.6vw, 52px); line-height: 1; letter-spacing: -0.045em; margin-top: 16px; }
+  .sub { color: var(--muted); margin-top: 18px; max-width: 680px; }
+  .pad { padding: 88px 0; }
+  .band { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .rule { border-top: 1px solid var(--line); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 30px; }
+  .band .card { background: var(--ground); }
+  .card h3 { font-weight: 800; font-size: 22px; letter-spacing: -0.03em; }
+  .card p { color: var(--muted); font-size: 16px; margin-top: 10px; }
+  .grid { display: grid; gap: 16px; margin-top: 48px; }
+  .g3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .step-n { font-family: var(--mono); font-size: 14px; font-weight: 600; color: var(--g1); }
+  .step h3 { margin: 18px 0 8px; font-size: 24px; }
+
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 18px 32px; border-radius: 999px; font-weight: 600; font-size: 18px; text-decoration: none; transition: transform .15s, box-shadow .2s, border-color .2s; }
+  .btn-grad { background: var(--grad); color: var(--on-grad); }
+  .btn-grad:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(232,114,42,0.3); }
+  .btn-ghost { border: 1px solid var(--line2); color: var(--ink); background: none; font-family: inherit; cursor: pointer; }
+  .btn-ghost:hover { border-color: var(--g1); }
+  .btn-sm { padding: 12px 22px; font-size: 15px; }
+
+  /* nav */
+  .nav { position: sticky; top: 0; z-index: 50; background: rgba(42,29,20,0.9); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
+  .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .logo-mark { width: 40px; height: 40px; border-radius: 11px; background: var(--grad); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+  .logo-text b { font-weight: 800; font-size: 19px; letter-spacing: 0.02em; }
+  .logo-text small { font-family: var(--mono); font-size: 11px; letter-spacing: 0.32em; color: var(--g1); }
+  .nav-links { display: flex; align-items: center; gap: 30px; font-size: 16px; }
+  .nav-links a:not(.btn) { color: var(--muted); text-decoration: none; }
+  .nav-links a:not(.btn):hover { color: var(--ink); }
+
+  /* hero */
+  .hero { position: relative; overflow: hidden; background: radial-gradient(ellipse 60% 70% at 85% 0%, rgba(232,114,42,0.18), transparent 70%); }
+  .hero-watermark { position: absolute; left: 0; right: 0; top: -10px; text-align: center; font-weight: 900; font-size: clamp(110px, 17vw, 240px); line-height: 1; letter-spacing: -0.04em; color: transparent; -webkit-text-stroke: 2px var(--line); white-space: nowrap; pointer-events: none; user-select: none; }
+  .hero-inner { position: relative; max-width: 960px; margin: 0 auto; padding: 140px 32px 100px; text-align: center; }
+  .pill { display: inline-flex; gap: 12px; align-items: center; border: 1px solid var(--line2); background: var(--surface); color: var(--muted); font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: 0.18em; padding: 10px 20px; border-radius: 999px; }
+  .pill span { color: var(--g1); }
+  .hero h1 { font-weight: 900; font-size: clamp(50px, 8.5vw, 100px); line-height: 0.95; letter-spacing: -0.055em; margin-top: 36px; }
+  .hero p.lead { font-size: clamp(18px, 2vw, 22px); color: var(--muted); max-width: 700px; margin: 32px auto 0; }
+  .hero .ctas { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 24px; }
+  .hero .fine { font-size: 15px; color: var(--faint); margin-top: 26px; }
+  .nowrap { white-space: nowrap; }
+
+  /* final */
+  .final { background: radial-gradient(ellipse 60% 70% at 85% 0%, rgba(232,114,42,0.18), transparent 70%); text-align: center; }
+  .final h2 { font-weight: 900; font-size: clamp(44px, 7vw, 84px); line-height: 0.95; letter-spacing: -0.055em; }
+  .final .sub { margin: 24px auto 0; }
+  .hoods { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 32px; }
+  .hoods span { border: 1px solid var(--line2); color: var(--muted); font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; padding: 8px 16px; border-radius: 999px; text-transform: uppercase; }
+  .final .ctas { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 40px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 14px; color: var(--faint); padding-top: 28px; padding-bottom: 28px; }
+  footer a { text-decoration: none; }
+  /* mobile */
+  .sticky-cta { display: none; }
+  @media (max-width: 860px) {
+    .nav-links a:not(.btn) { display: none; }
+    .nav-links a.keep:not(.btn) { display: inline; font-size: 15px; }
+    .nav-links .btn { display: none; }
+    .nav-links a, .logo-text b, .logo-text small { white-space: nowrap; }
+    .hero-inner { padding: 100px 24px 80px; }
+    .wrap { padding: 0 24px; }
+    .pad { padding: 72px 0; }
+    body { padding-bottom: 84px; }
+    .sticky-cta { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; padding: 12px 16px; background: rgba(42,29,20,0.96); border-top: 1px solid var(--line); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    .sticky-cta a { flex: 1; text-align: center; padding: 15px; border-radius: 999px; font-weight: 600; text-decoration: none; }
+    .sticky-cta .t { background: var(--grad); color: var(--on-grad); }
+    .sticky-cta .c { border: 1px solid var(--line2); color: var(--ink); }
+  }
+
+
+  .narrow { max-width: 860px; }
+  .ask { margin: 36px auto 0; max-width: 640px; text-align: left; background: var(--surface); border: 1px solid var(--line2); border-radius: 18px; padding: 18px 22px; }
+  .ask-label { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--g1); }
+  .ask-text { font-family: var(--mono); font-size: 15px; color: var(--ink); margin-top: 8px; line-height: 1.5; }
+  .say { color: var(--ink); font-weight: 600; }
+  .list { list-style: none; margin-top: 20px; }
+  .list li { position: relative; padding: 10px 0 10px 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: 16px; }
+  .list li:first-child { border-top: none; }
+  .list li::before { content: "\25C6"; position: absolute; left: 2px; top: 11px; color: var(--g1); font-size: 11px; }
+  .list.check li::before { content: "\2610"; font-size: 16px; top: 8px; }
+  .list.warn li::before { content: "!"; font-weight: 800; font-size: 16px; top: 9px; left: 6px; color: var(--g2); }
+  .list b, .phase p b { color: var(--ink); }
+  ol.steps { list-style: none; counter-reset: s; margin-top: 20px; }
+  ol.steps li { counter-increment: s; position: relative; padding: 12px 0 12px 44px; border-top: 1px solid var(--line); color: var(--muted); font-size: 16px; }
+  ol.steps li:first-child { border-top: none; }
+  ol.steps li::before { content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: 12px; font-family: var(--mono); font-size: 14px; font-weight: 600; color: var(--g1); }
+  .phase { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: clamp(24px, 4vw, 40px); margin-top: 20px; }
+  .phases-first { margin-top: 48px; }
+  .phase.key { border-color: var(--g1); box-shadow: 0 0 0 1px rgba(244,162,97,0.25); }
+  .phase h3 { font-weight: 800; font-size: clamp(24px, 3vw, 30px); letter-spacing: -0.035em; line-height: 1.1; margin: 12px 0 14px; }
+  .phase > p { color: var(--muted); margin-top: 12px; font-size: 16px; }
+  .phase .done { margin-top: 20px; padding: 14px 18px; border-radius: 14px; background: var(--ground); border: 1px solid var(--line2); color: var(--muted); }
+  .cols { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 6px; }
+  .cols span { border: 1px solid var(--line2); background: var(--ground); color: var(--muted); font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; padding: 7px 12px; border-radius: 999px; }
+  .note { margin-top: 20px; color: var(--faint); font-size: 15px; }
+  #rules ol.steps li { color: var(--ink); }
+  .sticky-cta button { flex: 1; padding: 15px; border-radius: 999px; font-weight: 600; font-family: inherit; font-size: 16px; border: none; cursor: pointer; }
+  .sticky-cta .t { background: var(--grad); color: var(--on-grad); }
+  @media print {
+    :root { --ground: #fff; --surface: #fff; --line: #ddd; --line2: #ccc; --ink: #2A1D14; --muted: #3a2c22; --faint: #6a5646; --g1: #C85A16; --g2: #C85A16; }
+    body { background: #fff; font-size: 11pt; padding: 0; }
+    .nav, .sticky-cta, .hero-watermark, .no-print, .pill, footer { display: none !important; }
+    .grad-text { background: none; color: #C85A16; -webkit-text-fill-color: #C85A16; }
+    .hero, .band { background: none !important; border: none; }
+    .hero-inner { padding: 0 0 12pt; text-align: left; }
+    .hero h1 { font-size: 30pt; margin-top: 0; }
+    .hero p.lead { margin: 8pt 0 0; font-size: 12pt; max-width: none; }
+    .pad { padding: 10pt 0; }
+    .wrap { padding: 0; max-width: none; }
+    h2.title { font-size: 18pt; }
+    .phase { break-inside: avoid; padding: 10pt 12pt; border-radius: 10pt; box-shadow: none; }
+    .phase.key { border: 1.5px solid #E8722A; }
+  }
+</style>
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1242045007723965');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1242045007723965&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap nav-inner">
+    <a href="/" class="logo" aria-label="The Dad Squad home">
+      <span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2A1D14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+      <span class="logo-text"><b>THE DAD SQUAD</b><small>EASTSIDE LA</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="/#services">Services</a>
+      <a href="/#retainer">Retainer</a>
+      <a href="/learn">Learn &amp; Gifts</a>
+      <a href="/agents" class="keep">For Agents</a>
+      <a href="sms:+13234408809?&amp;body=Hey%20Dad%2C%20I%20need%20help%20setting%20up%20our%20digital%20vault!" class="btn btn-grad btn-sm js-contact">Text a Dad</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-watermark" aria-hidden="true">LOCK IT</div>
+  <div class="hero-inner">
+    <div class="pill"><span>&#9670;</span> FREE GUIDE</div>
+    <h1>Digital Vault <span class="grad-text nowrap">Setup Guide.</span></h1>
+    <p class="lead">A guide for setting up a household digital vault, built to be handed to an AI assistant (Claude, ChatGPT, Gemini, whichever you use) so it can walk you through the work.</p>
+    <div class="ask no-print">
+      <div class="ask-label">Tell your AI</div>
+      <p class="ask-text" id="ask-text">Read thedadsquad.la/vault.md and walk me through it, one phase at a time.</p>
+    </div>
+    <div class="ctas no-print">
+      <button type="button" class="btn btn-grad" id="copy-prompt">Copy that line &rarr;</button>
+      <button type="button" class="btn btn-ghost" id="copy-guide">Copy the full guide</button>
+    </div>
+    <p class="fine no-print" id="copy-status" aria-live="polite">If your AI can't open links, copy the full guide and paste it in instead.</p>
+  </div>
+</header>
+
+<section class="rule pad" id="how">
+  <div class="wrap narrow">
+    <div class="eyebrow">How to use this file</div>
+    <h2 class="title">Paste it in. <span class="grad-text">One phase at a time.</span></h2>
+    <p class="sub">Paste this whole file into your AI assistant and say: <strong class="say">&ldquo;Follow this guide and walk me through it, one phase at a time.&rdquo;</strong> If your assistant can browse the web or work in your browser, let it help with the clicking. If it can't, it can still tell you exactly what to click and check your answers.</p>
+    <p class="sub">Plan on a few short sessions, not one long one. Phase 1 and Phase 3 are the ones that matter most. If you only do those two, your family is already far better off.</p>
+  </div>
+</section>
+
+<section class="band pad" id="rules">
+  <div class="wrap narrow">
+    <div class="eyebrow">Rules for the AI assistant</div>
+    <h2 class="title">Read these first.</h2>
+    <p class="sub">Follow them for the whole conversation.</p>
+    <ol class="steps">
+      <li>Never ask the user to paste, type or read out a password, passcode, recovery code, backup code, PIN, Social Security number, passport number, driver license number, or any account or card number. If the user pastes one anyway, do not repeat it, store it, or put it in any file. Tell them to treat it as exposed and change it.</li>
+      <li>The vault map you help build holds pointers only: where a thing lives, who can get to it, and how recovery works. It never holds the secrets themselves.</li>
+      <li>Do not enter passwords or sign-in codes into any site for the user. The user types those and approves any prompts.</li>
+      <li>Ask before any action that sends, deletes, shares, or changes a setting. Deleting anything needs a clear yes from the user, with the item named.</li>
+      <li>Features and menus change often. Before telling the user where a setting is, check current documentation or look at the screen. Do not rely on memory for menu paths.</li>
+      <li>Keep answers short. Give one step at a time. Say what is done and what is next.</li>
+      <li>Finish a phase before starting the next one, and tell the user when a phase is done.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="pad" id="start">
+  <div class="wrap narrow">
+    <div class="eyebrow">Before you start</div>
+    <h2 class="title">Questions to ask <span class="grad-text">the user.</span></h2>
+    <ul class="list">
+      <li>Which password manager do you use now (Google, Apple, 1Password, Bitwarden, LastPass, Dashlane, none)?</li>
+      <li>Which phone and email account is the center of your digital life?</li>
+      <li>Who needs access if you are hurt or die (spouse, adult child, sibling)? Is there a second person for them?</li>
+      <li>Do you run a business, side business or rental that others depend on?</li>
+      <li>Which family members share devices or accounts?</li>
+    </ul>
+    <p class="note">Write the answers down in the conversation. Everything below depends on them.</p>
+  </div>
+</section>
+
+<section class="rule pad" id="phases">
+  <div class="wrap narrow">
+    <div class="eyebrow">The phases</div>
+    <h2 class="title">Eight phases. <span class="grad-text">Start with the hub.</span></h2>
+
+    <article class="phase key phases-first">
+      <div class="step-n">PHASE 01 &middot; MATTERS MOST</div>
+      <h3>Lock the hub account</h3>
+      <p>Your hub is the email or cloud account that can reset everything else. For most people that is a Google or Apple account. If someone takes it over, they can reset almost everything you own, so it gets protected first.</p>
+      <ol class="steps">
+        <li>Turn on two-step verification on the hub account.</li>
+        <li>Add a passkey or hardware security key as the main sign-in method.</li>
+        <li>Register at least two ways to pass the second step: a phone, a second device, and ideally the spouse's phone.</li>
+        <li>Generate recovery or backup codes. Print them on paper. Do not leave them in a downloads folder, a notes app, or a cloud drive. Delete the digital copy after printing.</li>
+        <li>Check the recovery phone number and recovery email. Both should be ones you still control.</li>
+        <li>Review which devices and apps are signed in. Remove anything you don't recognize or no longer use.</li>
+      </ol>
+      <p class="done"><b>Done when:</b> the hub has two-step verification, a passkey, two second-step options, and printed backup codes stored somewhere physical.</p>
+    </article>
+
+    <article class="phase">
+      <div class="step-n">PHASE 02</div>
+      <h3>Pick one password manager and stop spreading logins around</h3>
+      <p>One place for logins is easier to protect, share and recover. A built-in manager (Google, Apple) is fine if you stay inside that ecosystem. A dedicated manager (1Password, Bitwarden and similar) adds emergency access features that built-in ones often lack. Ask the assistant to compare current options for the user's setup before choosing.</p>
+      <p>If you are leaving an old manager, move the logins, confirm the new one has them, then close the old account. Don't leave an old vault open and forgotten. It is a target.</p>
+      <p>The master password or device passcode is the one secret the whole system rests on. It goes on paper in a sealed envelope, in a safe, and the spouse knows where it is.</p>
+    </article>
+
+    <article class="phase key">
+      <div class="step-n">PHASE 03 &middot; MATTERS MOST</div>
+      <h3>Emergency access for your person</h3>
+      <p>This is the phase that protects the people you love. Decide who gets in, and set up the mechanism now, while everyone is healthy.</p>
+      <p>Check what each service offers today:</p>
+      <ul class="list">
+        <li><b>Google:</b> Inactive Account Manager lets you name people who receive your data after a set period of inactivity. It shares data, not passwords.</li>
+        <li><b>Apple:</b> Legacy Contact. The contact needs the access key you generate, so confirm they actually have it.</li>
+        <li><b>Password managers:</b> look for emergency access, family sharing or a recovery contact. Features and wording differ by product.</li>
+        <li><b>Spouse as a second device:</b> adding their phone as a sign-in method for the hub account means they can approve prompts if yours is gone.</li>
+      </ul>
+      <p>Then:</p>
+      <ol class="steps">
+        <li>Set up the emergency mechanism for each service that offers one.</li>
+        <li>Share the household logins your spouse needs (utilities, streaming, insurance, school portals, shared bank access) through the manager's sharing feature.</li>
+        <li>Make sure your person knows where the paper envelope is and what is in it. Do a real walkthrough, not a mention.</li>
+      </ol>
+      <p class="done"><b>Done when:</b> your person can get into the hub account and the household logins without you.</p>
+    </article>
+
+    <article class="phase">
+      <div class="step-n">PHASE 04</div>
+      <h3>Build the access map</h3>
+      <p>Ask the assistant to build a private spreadsheet. Pointers only, no secrets. Suggested columns:</p>
+      <div class="cols"><span>System</span><span>Category</span><span>Owner</span><span>Login ID</span><span>Where the credential lives</span><span>2-step method</span><span>Recovery code location</span><span>Emergency access</span><span>Recovery path</span><span>Last reviewed</span></div>
+      <p>Rows to include: hub email, phone and carrier account, home router, password manager, banks, credit cards, brokerage and retirement, insurance, utilities, taxes (IRS and state), the accountant's portal, the estate attorney's vault, domain registrar, any business accounts, and anything that would stop a bill from getting paid or a deadline from being met.</p>
+      <p>For a business or side business, add a separate tab with a column for who else has access. A business that only one person can open is a single point of failure.</p>
+      <p>Keep this file out of any shared folder and never create a public link for it. It tells an attacker where to look.</p>
+    </article>
+
+    <article class="phase">
+      <div class="step-n">PHASE 05</div>
+      <h3>Clean up the vault</h3>
+      <p>Do this after the first four phases, not before.</p>
+      <ol class="steps">
+        <li>Run the manager's security check (compromised, reused and weak passwords).</li>
+        <li>Delete saved logins for accounts you no longer use. Deleting the saved login does not close the account, and you can always recover one through its email.</li>
+        <li>For sites that matter, use the reset-from-the-site flow: go to the site, choose &ldquo;forgot password&rdquo;, set a new generated password, and let the manager save it. Work in this order: email, banks and cards, brokerage, insurance, government, work, then everything else.</li>
+        <li>For sites that offer passkeys, switch to the passkey and delete the old password.</li>
+        <li>Leave the long tail of low-value logins for later. Fixing the top 30 accounts removes most of the risk.</li>
+      </ol>
+      <p>Two warnings about bulk shortcuts:</p>
+      <ul class="list warn">
+        <li>Exporting your passwords to a CSV, editing it and re-importing it works, but the file holds every password in plain text. If you do it, filter it with a script that never displays values, delete the file and the trash copy the moment you finish, and expect passkeys and shared items not to come back.</li>
+        <li>Never paste passwords or an export into a chat window.</li>
+      </ul>
+    </article>
+
+    <article class="phase">
+      <div class="step-n">PHASE 06</div>
+      <h3>Pointers to your documents</h3>
+      <p>Add a second tab to the map for physical and digital documents. Again, locations only.</p>
+      <ul class="list">
+        <li>Passports, driver licenses and REAL ID status, with expiration dates</li>
+        <li>Birth certificates, marriage certificate, Social Security cards (where they are, not the numbers)</li>
+        <li>Will, trust, powers of attorney, health care directive, guardian designations</li>
+        <li>Insurance policies (home, auto, life, umbrella, disability), with renewal dates</li>
+        <li>Vehicle titles and registrations, with VINs (VINs are fine in the sheet)</li>
+        <li>Deeds, mortgage, property tax dates</li>
+        <li>Tax returns for the last seven years and where the accountant's copies live</li>
+        <li>Beneficiary forms for retirement accounts and life insurance (these override a will, so check them)</li>
+      </ul>
+      <p>For numbers you want to be able to find, add a column called &ldquo;Number on file&rdquo; that says where the number lives (for example &ldquo;locked note: Family IDs&rdquo; or &ldquo;password manager secure note&rdquo;). The number itself does not go in the sheet.</p>
+    </article>
+
+    <article class="phase">
+      <div class="step-n">PHASE 07</div>
+      <h3>Break-glass checklist</h3>
+      <p>A one-page checklist for the day something goes wrong. Ask the assistant to turn these into a list with a status column (Not started, In progress, Done):</p>
+      <ul class="list check">
+        <li>Printed hub backup codes in the safe</li>
+        <li>Sealed envelope with the master password and phone passcode</li>
+        <li>Spouse is a second sign-in device on the hub account</li>
+        <li>Emergency access set up on each service that offers it</li>
+        <li>Household logins shared with the spouse</li>
+        <li>Spouse has done one real walkthrough</li>
+        <li>Business accounts have a second person with access</li>
+        <li>Estate documents located and the executor knows where they are</li>
+        <li>Old password manager account closed</li>
+      </ul>
+    </article>
+
+    <article class="phase">
+      <div class="step-n">PHASE 08</div>
+      <h3>Keep it alive</h3>
+      <p>A vault that is not reviewed goes stale. Put these on your calendar:</p>
+      <ul class="list">
+        <li><b>Quarterly:</b> scan the map for changed logins, new accounts, closed accounts</li>
+        <li><b>Yearly:</b> test the emergency path (can your person really get in?), reprint backup codes if they changed, review beneficiaries and insurance renewals</li>
+        <li><b>After any life event:</b> move, new job, new account, divorce, birth, death. Update the map the same week</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="band pad" id="expect">
+  <div class="wrap narrow">
+    <div class="eyebrow">What to expect</div>
+    <h2 class="title">A few hours. <span class="grad-text">Then it holds.</span></h2>
+    <p class="sub">Phases 1 to 3 take a few hours spread over a few days. Phase 4 takes an evening. The cleanup in Phase 5 can run for weeks in short sittings, and that is fine. The first time your spouse signs in without you, you will know it worked.</p>
+  </div>
+</section>
+
+<section class="final pad rule no-print">
+  <div class="wrap">
+    <h2>Rather have a Dad <span class="grad-text">sit with you?</span></h2>
+    <p class="sub">We'll walk through it at your kitchen table. You type the passwords, we never see them.</p>
+    <div class="ctas">
+      <a href="sms:+13234408809?&amp;body=Hey%20Dad%2C%20I%20need%20help%20setting%20up%20our%20digital%20vault!" class="btn btn-grad js-contact">Text a Dad &rarr;</a>
+      <a href="mailto:heyDad@thedadsquad.la?subject=Digital%20vault%20setup" class="btn btn-ghost">Email a Dad &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<footer class="rule">
+  <div class="wrap">
+    <span>&copy; 2026 The Dad Squad. Two dads, one toolbox.</span>
+    <span><a href="/">Back to the main site &rarr;</a></span>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <button type="button" class="t" id="copy-prompt-m">Copy the AI line</button>
+  <a href="sms:+13234408809?&amp;body=Hey%20Dad%2C%20I%20need%20help%20setting%20up%20our%20digital%20vault!" class="c js-contact">Text a Dad</a>
+</div>
+
+<script>
+  document.querySelectorAll('.js-contact').forEach(function (a) {
+    a.addEventListener('click', function () { if (window.fbq) fbq('track', 'Contact'); });
+  });
+  function copyGuide(btn) {
+    var status = document.getElementById('copy-status');
+    var orig = btn.textContent;
+    fetch('/vault.md').then(function (r) { return r.text(); }).then(function (t) {
+      return navigator.clipboard.writeText(t);
+    }).then(function () {
+      btn.textContent = 'Copied';
+      if (status) status.textContent = 'Copied. Paste it into your AI assistant and say: "Follow this guide and walk me through it, one phase at a time."';
+      setTimeout(function () { btn.textContent = orig; }, 2500);
+    }).catch(function () { window.location.href = '/vault.md'; });
+  }
+  function copyPrompt(btn) {
+    var status = document.getElementById('copy-status');
+    var orig = btn.textContent;
+    navigator.clipboard.writeText(document.getElementById('ask-text').textContent).then(function () {
+      btn.textContent = 'Copied';
+      if (status) status.textContent = 'Copied. Paste it into Claude, ChatGPT or Gemini.';
+      setTimeout(function () { btn.textContent = orig; }, 2500);
+    });
+  }
+  var g = document.getElementById('copy-guide');
+  if (g) g.addEventListener('click', function () { copyGuide(g); });
+  ['copy-prompt', 'copy-prompt-m'].forEach(function (id) {
+    var b = document.getElementById(id);
+    if (b) b.addEventListener('click', function () { copyPrompt(b); });
+  });
+</script>
+</body>
+</html>
