@@ -6,7 +6,7 @@ Append-only. Newest entries at top. Every strategic decision made during a Claud
 
 ## 2026-12-30
 
-- **Drafted /build page, "Building 101 Tutorials":** six quick house how-tos and an eight-phase kitchen cabinet series, with video slots Jason will fill. "Building 101" added to desktop nav and to the home and Learn footers. Published same day.
+- **Drafted /build page, "Building 101 Tutorials":** six quick house how-tos and an eight-phase kitchen cabinet series, with video slots Jason will fill. "Building 101" added to desktop nav and to the home and Learn footers. Published same day, followed by a full page for each how-to and cabinet phase under /build/.
 
 ---
 
