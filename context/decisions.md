@@ -4,6 +4,12 @@ Append-only. Newest entries at top. Every strategic decision made during a Claud
 
 ---
 
+## 2026-12-30
+
+- **Drafted /build page, "Building 101 Tutorials":** six quick house how-tos and an eight-phase kitchen cabinet series, with video slots Jason will fill. "Building 101" added to desktop nav and to the home and Learn footers. Published same day.
+
+---
+
 ## 2026-12-13
 
 - **New /vault page: free Digital Vault Setup Guide** for the local community, under the AI & Tech Support offering. The guide lives as plain text at thedadsquad.la/vault.md so people can point their AI at it ("Read thedadsquad.la/vault.md and walk me through it, one phase at a time"); the page also has a copy-the-full-guide button for AIs that can't open links, and a "Text a Dad" CTA for in-person help. /digital-vault also resolves. Not added to the nav yet.

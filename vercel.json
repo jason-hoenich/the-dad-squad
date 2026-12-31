@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/build",
+      "destination": "/build.html"
+    },
+    {
       "source": "/shop",
       "destination": "/index.html"
     },
